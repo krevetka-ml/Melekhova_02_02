@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Конвертер единиц информации</string>
+    <string-array name="units">
+        <item>Байт</item>
+        <item>Килобайт</item>
+        <item>Мегабайт</item>
+        <item>Гигабайт</item>
+    </string-array>
+</resources>
